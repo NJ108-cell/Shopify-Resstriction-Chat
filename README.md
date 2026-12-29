@@ -4,7 +4,14 @@
 
 **Project dashboard:** [Repository](https://github.com/NJ108-cell/Shopify-Resstriction-Chat) · [Issues](https://github.com/NJ108-cell/Shopify-Resstriction-Chat/issues) · [Releases](https://github.com/NJ108-cell/Shopify-Resstriction-Chat/releases)
 
-[Overview](#overview) · [Features](#features) · [Technology stack](#technology-stack) · [Getting started](#getting-started) · [Usage](#usage) · [Contributing](#contributing) · [Detailed documentation](#detailed-documentation)
+<table><tr><td><strong>SHOPIFY / RESTRICTION SUPPORT</strong><br>A focused chat experience for helping shoppers understand product or store restrictions.</td><td align="right"><code>SHOP</code> ↔ <code>ASSIST</code></td></tr></table>
+
+<details><summary>Open the integration guide</summary>
+
+[Overview](#overview) · [Features](#features) · [Technology](#technology-stack) · [Setup](#getting-started)
+
+</details>
+
 
 ## Overview
 
